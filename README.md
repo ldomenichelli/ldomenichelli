@@ -28,10 +28,10 @@ This profile is where I share research code, experiments, and side projects.
 <!-- DAILY-COMIC-START -->
 <div align="center">
   <h3>📅 XKCD of the day</h3>
-  <a href="https://xkcd.com/914/">
-    <img src="https://imgs.xkcd.com/comics/ice.png" alt="Ice" width="520" />
+  <a href="https://xkcd.com/693/">
+    <img src="https://imgs.xkcd.com/comics/childrens_fantasy.png" alt="Children&#x27;s Fantasy" width="520" />
   </a>
-  <p><strong>Ice</strong> · xkcd #914 · 2011-06-20</p>
-  <p><sub>On the plus side, she wrote &#x27;Welcome to the AAA Club!&#x27; in lipstick on the bathroom mirror, and left me a membership/roadside assistance card on the counter.</sub></p>
+  <p><strong>Children&#x27;s Fantasy</strong> · xkcd #693 · 2010-01-25</p>
+  <p><sub>I was going to be a scientist, but that seems silly now. Magical worlds exist. I&#x27;ve learned a huge truth about our place in the universe. I&#x27;m supposed to care about college? I mean, FUCK.</sub></p>
 </div>
 <!-- DAILY-COMIC-END -->
