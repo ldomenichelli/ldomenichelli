@@ -28,10 +28,10 @@ This profile is where I share research code, experiments, and side projects.
 <!-- DAILY-COMIC-START -->
 <div align="center">
   <h3>📅 XKCD of the day</h3>
-  <a href="https://xkcd.com/693/">
-    <img src="https://imgs.xkcd.com/comics/childrens_fantasy.png" alt="Children&#x27;s Fantasy" width="520" />
+  <a href="https://xkcd.com/695/">
+    <img src="https://imgs.xkcd.com/comics/spirit.png" alt="Spirit" width="520" />
   </a>
-  <p><strong>Children&#x27;s Fantasy</strong> · xkcd #693 · 2010-01-25</p>
-  <p><sub>I was going to be a scientist, but that seems silly now. Magical worlds exist. I&#x27;ve learned a huge truth about our place in the universe. I&#x27;m supposed to care about college? I mean, FUCK.</sub></p>
+  <p><strong>Spirit</strong> · xkcd #695 · 2010-01-29</p>
+  <p><sub>On January 26th, 2274 Mars days into the mission, NASA declared Spirit a &#x27;stationary research station&#x27;, expected to stay operational for several more months until the dust buildup on its solar panels forces a final shutdown.</sub></p>
 </div>
 <!-- DAILY-COMIC-END -->
