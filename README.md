@@ -28,10 +28,10 @@ This profile is where I share research code, experiments, and side projects.
 <!-- DAILY-COMIC-START -->
 <div align="center">
   <h3>📅 XKCD of the day</h3>
-  <a href="https://xkcd.com/695/">
-    <img src="https://imgs.xkcd.com/comics/spirit.png" alt="Spirit" width="520" />
+  <a href="https://xkcd.com/474/">
+    <img src="https://imgs.xkcd.com/comics/turn-on.png" alt="Turn-On" width="520" />
   </a>
-  <p><strong>Spirit</strong> · xkcd #695 · 2010-01-29</p>
-  <p><sub>On January 26th, 2274 Mars days into the mission, NASA declared Spirit a &#x27;stationary research station&#x27;, expected to stay operational for several more months until the dust buildup on its solar panels forces a final shutdown.</sub></p>
+  <p><strong>Turn-On</strong> · xkcd #474 · 2008-09-10</p>
+  <p><sub>Supercollider?  I &#x27;ardly know &#x27;er!</sub></p>
 </div>
 <!-- DAILY-COMIC-END -->
