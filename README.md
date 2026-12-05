@@ -28,10 +28,10 @@ This profile is where I share research code, experiments, and side projects.
 <!-- DAILY-COMIC-START -->
 <div align="center">
   <h3>📅 XKCD of the day</h3>
-  <a href="https://xkcd.com/474/">
-    <img src="https://imgs.xkcd.com/comics/turn-on.png" alt="Turn-On" width="520" />
+  <a href="https://xkcd.com/252/">
+    <img src="https://imgs.xkcd.com/comics/escalators.png" alt="Escalators" width="520" />
   </a>
-  <p><strong>Turn-On</strong> · xkcd #474 · 2008-09-10</p>
-  <p><sub>Supercollider?  I &#x27;ardly know &#x27;er!</sub></p>
+  <p><strong>Escalators</strong> · xkcd #252 · 2007-04-23</p>
+  <p><sub>The one time I tried, I got hit by a slinky going down at double speed.</sub></p>
 </div>
 <!-- DAILY-COMIC-END -->
