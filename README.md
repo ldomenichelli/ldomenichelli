@@ -28,10 +28,10 @@ This profile is where I share research code, experiments, and side projects.
 <!-- DAILY-COMIC-START -->
 <div align="center">
   <h3>📅 XKCD of the day</h3>
-  <a href="https://xkcd.com/33/">
-    <img src="https://imgs.xkcd.com/comics/self-reference.jpg" alt="Self-reference" width="520" />
+  <a href="https://xkcd.com/34/">
+    <img src="https://imgs.xkcd.com/comics/flowers.jpg" alt="Flowers" width="520" />
   </a>
-  <p><strong>Self-reference</strong> · xkcd #33 · 2006-01-01</p>
-  <p><sub>I think about self-reference a lot.  Example: this comment.</sub></p>
+  <p><strong>Flowers</strong> · xkcd #34 · 2006-01-01</p>
+  <p><sub>This is actually pencil on paper, just inverted and colored</sub></p>
 </div>
 <!-- DAILY-COMIC-END -->
