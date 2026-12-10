@@ -28,10 +28,10 @@ This profile is where I share research code, experiments, and side projects.
 <!-- DAILY-COMIC-START -->
 <div align="center">
   <h3>📅 XKCD of the day</h3>
-  <a href="https://xkcd.com/34/">
-    <img src="https://imgs.xkcd.com/comics/flowers.jpg" alt="Flowers" width="520" />
+  <a href="https://xkcd.com/3148/">
+    <img src="https://imgs.xkcd.com/comics/100_all_achievements.png" alt="100% All Achievements" width="520" />
   </a>
-  <p><strong>Flowers</strong> · xkcd #34 · 2006-01-01</p>
-  <p><sub>This is actually pencil on paper, just inverted and colored</sub></p>
+  <p><strong>100% All Achievements</strong> · xkcd #3148 · 2025-09-29</p>
+  <p><sub>I&#x27;m trying to share my footage of the full run to prove it&#x27;s not tool-assisted, but the uploader has problems with video lengths of more than a decade.</sub></p>
 </div>
 <!-- DAILY-COMIC-END -->
