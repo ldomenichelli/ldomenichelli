@@ -28,10 +28,10 @@ This profile is where I share research code, experiments, and side projects.
 <!-- DAILY-COMIC-START -->
 <div align="center">
   <h3>📅 XKCD of the day</h3>
-  <a href="https://xkcd.com/3148/">
-    <img src="https://imgs.xkcd.com/comics/100_all_achievements.png" alt="100% All Achievements" width="520" />
+  <a href="https://xkcd.com/3149/">
+    <img src="https://imgs.xkcd.com/comics/measure_twice_cut_once.png" alt="Measure Twice, Cut Once" width="520" />
   </a>
-  <p><strong>100% All Achievements</strong> · xkcd #3148 · 2025-09-29</p>
-  <p><sub>I&#x27;m trying to share my footage of the full run to prove it&#x27;s not tool-assisted, but the uploader has problems with video lengths of more than a decade.</sub></p>
+  <p><strong>Measure Twice, Cut Once</strong> · xkcd #3149 · 2025-10-01</p>
+  <p><sub>&quot;Measure zero times, cut zero times.&quot; --carpenter who has achieved enlightenment and realized the wood is fine where it is</sub></p>
 </div>
 <!-- DAILY-COMIC-END -->
