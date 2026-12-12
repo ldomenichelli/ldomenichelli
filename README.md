@@ -28,10 +28,10 @@ This profile is where I share research code, experiments, and side projects.
 <!-- DAILY-COMIC-START -->
 <div align="center">
   <h3>📅 XKCD of the day</h3>
-  <a href="https://xkcd.com/3149/">
-    <img src="https://imgs.xkcd.com/comics/measure_twice_cut_once.png" alt="Measure Twice, Cut Once" width="520" />
+  <a href="https://xkcd.com/2929/">
+    <img src="https://imgs.xkcd.com/comics/good_and_bad_ideas.png" alt="Good and Bad Ideas" width="520" />
   </a>
-  <p><strong>Measure Twice, Cut Once</strong> · xkcd #3149 · 2025-10-01</p>
-  <p><sub>&quot;Measure zero times, cut zero times.&quot; --carpenter who has achieved enlightenment and realized the wood is fine where it is</sub></p>
+  <p><strong>Good and Bad Ideas</strong> · xkcd #2929 · 2024-05-06</p>
+  <p><sub>While it seemed like a fun prank at the time, I realize my prank fire extinguishers full of leaded gasoline were a mistake.</sub></p>
 </div>
 <!-- DAILY-COMIC-END -->
