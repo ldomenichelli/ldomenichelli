@@ -28,10 +28,10 @@ This profile is where I share research code, experiments, and side projects.
 <!-- DAILY-COMIC-START -->
 <div align="center">
   <h3>📅 XKCD of the day</h3>
-  <a href="https://xkcd.com/2929/">
-    <img src="https://imgs.xkcd.com/comics/good_and_bad_ideas.png" alt="Good and Bad Ideas" width="520" />
+  <a href="https://xkcd.com/2930/">
+    <img src="https://imgs.xkcd.com/comics/google_solar_cycle.png" alt="Google Solar Cycle" width="520" />
   </a>
-  <p><strong>Good and Bad Ideas</strong> · xkcd #2929 · 2024-05-06</p>
-  <p><sub>While it seemed like a fun prank at the time, I realize my prank fire extinguishers full of leaded gasoline were a mistake.</sub></p>
+  <p><strong>Google Solar Cycle</strong> · xkcd #2930 · 2024-05-08</p>
+  <p><sub>From Google Trends, it looks like the lag between people Googling cocktail recipes and &#x27;hangover cure&#x27; is 14 hours.</sub></p>
 </div>
 <!-- DAILY-COMIC-END -->
