@@ -28,10 +28,10 @@ This profile is where I share research code, experiments, and side projects.
 <!-- DAILY-COMIC-START -->
 <div align="center">
   <h3>📅 XKCD of the day</h3>
-  <a href="https://xkcd.com/2931/">
-    <img src="https://imgs.xkcd.com/comics/chasing.png" alt="Chasing" width="520" />
+  <a href="https://xkcd.com/2712/">
+    <img src="https://imgs.xkcd.com/comics/gravity.png" alt="Gravity" width="520" />
   </a>
-  <p><strong>Chasing</strong> · xkcd #2931 · 2024-05-10</p>
-  <p><sub>Certain hybrid events can only happen in certain locations where all the conditions are present; chasers flock to the area in and around Kansas known as tumbleweed-colliding-with-possum alley.</sub></p>
+  <p><strong>Gravity</strong> · xkcd #2712 · 2022-12-16</p>
+  <p><sub>It&#x27;s a long way down.</sub></p>
 </div>
 <!-- DAILY-COMIC-END -->
