@@ -28,10 +28,10 @@ This profile is where I share research code, experiments, and side projects.
 <!-- DAILY-COMIC-START -->
 <div align="center">
   <h3>📅 XKCD of the day</h3>
-  <a href="https://xkcd.com/2712/">
-    <img src="https://imgs.xkcd.com/comics/gravity.png" alt="Gravity" width="520" />
+  <a href="https://xkcd.com/2492/">
+    <img src="https://imgs.xkcd.com/comics/commonly_mispronounced_equations.png" alt="Commonly Mispronounced Equations" width="520" />
   </a>
-  <p><strong>Gravity</strong> · xkcd #2712 · 2022-12-16</p>
-  <p><sub>It&#x27;s a long way down.</sub></p>
+  <p><strong>Commonly Mispronounced Equations</strong> · xkcd #2492 · 2021-07-21</p>
+  <p><sub>&quot;Epsihootamoo doopsiquorps&quot; --the Schrödinger equation for the hydrogen atom</sub></p>
 </div>
 <!-- DAILY-COMIC-END -->
