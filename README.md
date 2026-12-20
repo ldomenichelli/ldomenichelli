@@ -28,10 +28,10 @@ This profile is where I share research code, experiments, and side projects.
 <!-- DAILY-COMIC-START -->
 <div align="center">
   <h3>📅 XKCD of the day</h3>
-  <a href="https://xkcd.com/2273/">
-    <img src="https://imgs.xkcd.com/comics/truck_proximity.png" alt="Truck Proximity" width="520" />
+  <a href="https://xkcd.com/2274/">
+    <img src="https://imgs.xkcd.com/comics/stargazing_3.png" alt="Stargazing 3" width="520" />
   </a>
-  <p><strong>Truck Proximity</strong> · xkcd #2273 · 2020-02-26</p>
-  <p><sub>See also: Farm animals and dinosaurs. I am so confident that there exists children&#x27;s media that involves dinosaurs driving trucks on a farm that I&#x27;m writing this without even Googling to check.</sub></p>
+  <p><strong>Stargazing 3</strong> · xkcd #2274 · 2020-02-28</p>
+  <p><sub>If we can destroy enough of the lights in our region, we may see more comets, but that&#x27;s a risk we&#x27;ll have to take.</sub></p>
 </div>
 <!-- DAILY-COMIC-END -->
