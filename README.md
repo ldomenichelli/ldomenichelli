@@ -28,10 +28,10 @@ This profile is where I share research code, experiments, and side projects.
 <!-- DAILY-COMIC-START -->
 <div align="center">
   <h3>📅 XKCD of the day</h3>
-  <a href="https://xkcd.com/2274/">
-    <img src="https://imgs.xkcd.com/comics/stargazing_3.png" alt="Stargazing 3" width="520" />
+  <a href="https://xkcd.com/2275/">
+    <img src="https://imgs.xkcd.com/comics/coronavirus_name.png" alt="Coronavirus Name" width="520" />
   </a>
-  <p><strong>Stargazing 3</strong> · xkcd #2274 · 2020-02-28</p>
-  <p><sub>If we can destroy enough of the lights in our region, we may see more comets, but that&#x27;s a risk we&#x27;ll have to take.</sub></p>
+  <p><strong>Coronavirus Name</strong> · xkcd #2275 · 2020-03-02</p>
+  <p><sub>It&#x27;s important to keep the spider from touching your face.</sub></p>
 </div>
 <!-- DAILY-COMIC-END -->
