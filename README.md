@@ -28,10 +28,10 @@ This profile is where I share research code, experiments, and side projects.
 <!-- DAILY-COMIC-START -->
 <div align="center">
   <h3>📅 XKCD of the day</h3>
-  <a href="https://xkcd.com/2275/">
-    <img src="https://imgs.xkcd.com/comics/coronavirus_name.png" alt="Coronavirus Name" width="520" />
+  <a href="https://xkcd.com/2055/">
+    <img src="https://imgs.xkcd.com/comics/bluetooth.png" alt="Bluetooth" width="520" />
   </a>
-  <p><strong>Coronavirus Name</strong> · xkcd #2275 · 2020-03-02</p>
-  <p><sub>It&#x27;s important to keep the spider from touching your face.</sub></p>
+  <p><strong>Bluetooth</strong> · xkcd #2055 · 2018-10-05</p>
+  <p><sub>Bluetooth is actually named for the tenth-century Viking king Harald &quot;Bluetooth&quot; Gormsson, but the protocol developed by Harald was a wireless charging standard unrelated to the modern Bluetooth except by name.</sub></p>
 </div>
 <!-- DAILY-COMIC-END -->
