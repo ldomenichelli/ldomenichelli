@@ -28,10 +28,10 @@ This profile is where I share research code, experiments, and side projects.
 <!-- DAILY-COMIC-START -->
 <div align="center">
   <h3>📅 XKCD of the day</h3>
-  <a href="https://xkcd.com/2055/">
-    <img src="https://imgs.xkcd.com/comics/bluetooth.png" alt="Bluetooth" width="520" />
+  <a href="https://xkcd.com/2056/">
+    <img src="https://imgs.xkcd.com/comics/horror_movies.png" alt="Horror Movies" width="520" />
   </a>
-  <p><strong>Bluetooth</strong> · xkcd #2055 · 2018-10-05</p>
-  <p><sub>Bluetooth is actually named for the tenth-century Viking king Harald &quot;Bluetooth&quot; Gormsson, but the protocol developed by Harald was a wireless charging standard unrelated to the modern Bluetooth except by name.</sub></p>
+  <p><strong>Horror Movies</strong> · xkcd #2056 · 2018-10-08</p>
+  <p><sub>&quot;Isn&#x27;t the original Jurassic Park your favorite movie of all time?&quot; &quot;Yes, but that&#x27;s because I like dinosaurs and I WANT there to be an island full of them. If John Hammond&#x27;s lab had been breeding serial killers in creepy masks, I wouldn&#x27;t have watched!&quot; &quot;Wait, are you sure? That could actually be good.&quot; &quot;Ok, I WOULD watch the scenes where Jeff Goldblum tries to convince a bunch of executives that the park is a bad idea.&quot;</sub></p>
 </div>
 <!-- DAILY-COMIC-END -->
