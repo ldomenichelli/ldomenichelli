@@ -28,10 +28,10 @@ This profile is where I share research code, experiments, and side projects.
 <!-- DAILY-COMIC-START -->
 <div align="center">
   <h3>📅 XKCD of the day</h3>
-  <a href="https://xkcd.com/1399/">
-    <img src="https://imgs.xkcd.com/comics/chaos.png" alt="Chaos" width="520" />
+  <a href="https://xkcd.com/1400/">
+    <img src="https://imgs.xkcd.com/comics/d_b_cooper.png" alt="D.B. Cooper" width="520" />
   </a>
-  <p><strong>Chaos</strong> · xkcd #1399 · 2014-07-25</p>
-  <p><sub>Although the oral exam for the doctorate was just &#x27;can you do that weird laugh?&#x27;</sub></p>
+  <p><strong>D.B. Cooper</strong> · xkcd #1400 · 2014-07-28</p>
+  <p><sub>&#x27;Why on Earth would someone commit air piracy just to finance a terrible movie decades later?&#x27; &#x27;People are very strange these days.&#x27;</sub></p>
 </div>
 <!-- DAILY-COMIC-END -->
