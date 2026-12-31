@@ -28,10 +28,10 @@ This profile is where I share research code, experiments, and side projects.
 <!-- DAILY-COMIC-START -->
 <div align="center">
   <h3>📅 XKCD of the day</h3>
-  <a href="https://xkcd.com/1400/">
-    <img src="https://imgs.xkcd.com/comics/d_b_cooper.png" alt="D.B. Cooper" width="520" />
+  <a href="https://xkcd.com/1180/">
+    <img src="https://imgs.xkcd.com/comics/virus_venn_diagram.png" alt="Virus Venn Diagram" width="520" />
   </a>
-  <p><strong>D.B. Cooper</strong> · xkcd #1400 · 2014-07-28</p>
-  <p><sub>&#x27;Why on Earth would someone commit air piracy just to finance a terrible movie decades later?&#x27; &#x27;People are very strange these days.&#x27;</sub></p>
+  <p><strong>Virus Venn Diagram</strong> · xkcd #1180 · 2013-03-01</p>
+  <p><sub>Within five minutes of the Singularity appearing, somebody will suggest defragging it.</sub></p>
 </div>
 <!-- DAILY-COMIC-END -->
